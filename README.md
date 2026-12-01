@@ -2539,6 +2539,10 @@ Paper-backed implementations are linked beside their papers above. The following
    Cafe Boon. [[Website](https://cloudalterego.cafeboon.com)] [[Docs](https://cloudalterego.cafeboon.com/docs.html)] [[GitHub](https://github.com/SebastiaanBoon/cloud-alter-ego)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Cross_Client-yellowgreen) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **SQLite Graph Memory**\
+   tonydzi. [[GitHub](https://github.com/tonydzi/sqlite-graph-memory)]\
+   ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Graph_Memory-purple) ![](https://img.shields.io/badge/-MCP-lightgrey)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
