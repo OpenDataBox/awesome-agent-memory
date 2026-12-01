@@ -2543,6 +2543,10 @@ Paper-backed implementations are linked beside their papers above. The following
    tonydzi. [[GitHub](https://github.com/tonydzi/sqlite-graph-memory)]\
    ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Graph_Memory-purple) ![](https://img.shields.io/badge/-MCP-lightgrey)
 
+1. **past.dev (Long-Term Memory API for AI Agents)**\
+   past.dev. [[Website](https://past.dev)] [[Docs](https://past.dev/docs/memory-api/overview)] [[MCP](https://github.com/pastdotdev/mcp)] [[Benchmarks](https://github.com/pastdotdev/benchmarks)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
