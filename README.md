@@ -2547,6 +2547,10 @@ Paper-backed implementations are linked beside their papers above. The following
    past.dev. [[Website](https://past.dev)] [[Docs](https://past.dev/docs/memory-api/overview)] [[MCP](https://github.com/pastdotdev/mcp)] [[Benchmarks](https://github.com/pastdotdev/benchmarks)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **ownmem (End-to-End Encrypted Memory Shared Across AI Clients and Coding Agents)**\
+   ownmem-ai. [[Website](https://ownmem.ai)] [[Docs](https://ownmem.ai/docs/nest-mode)] [[GitHub](https://github.com/ownmem-ai/cli)] [MIT](https://github.com/ownmem-ai/cli/blob/main/LICENSE) (CLI).\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Encrypted-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
