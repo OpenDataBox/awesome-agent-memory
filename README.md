@@ -2551,6 +2551,10 @@ Paper-backed implementations are linked beside their papers above. The following
    ownmem-ai. [[Website](https://ownmem.ai)] [[Docs](https://ownmem.ai/docs/nest-mode)] [[GitHub](https://github.com/ownmem-ai/cli)] [MIT](https://github.com/ownmem-ai/cli/blob/main/LICENSE) (CLI).\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Encrypted-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **ValorBrain (Shared Memory of Dated Facts and Decisions for Teams of AI Agents)**\
+   Valor Digital. [[Website](https://valorbrain.com.br/?utm_source=opendatabox&utm_medium=diretorio&utm_campaign=autoridade)] [[Docs](https://docs.valorbrain.com.br)] [[GitHub](https://github.com/ValorBrain/valorbrain-cli)] [MIT](https://github.com/ValorBrain/valorbrain-cli/blob/main/LICENSE) (CLI). [[Benchmark](https://github.com/ValorBrain/valorbrain-amb)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Shared_Team_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
