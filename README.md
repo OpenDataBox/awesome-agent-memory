@@ -2555,6 +2555,10 @@ Paper-backed implementations are linked beside their papers above. The following
    Valor Digital. [[Website](https://valorbrain.com.br/?utm_source=opendatabox&utm_medium=diretorio&utm_campaign=autoridade)] [[Docs](https://docs.valorbrain.com.br)] [[GitHub](https://github.com/ValorBrain/valorbrain-cli)] [MIT](https://github.com/ValorBrain/valorbrain-cli/blob/main/LICENSE) (CLI). [[Benchmark](https://github.com/ValorBrain/valorbrain-amb)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Shared_Team_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **NeoCore (One Local Memory Shared by Claude Code, Codex, Cursor, Gemini CLI and Hermes)**\
+   VincentPorquet777. [[Website](https://aiforge.uk/neocore/)] [[GitHub](https://github.com/VincentPorquet777/neocore)] [Apache-2.0](https://github.com/VincentPorquet777/neocore/blob/main/LICENSE).\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Cross_Client-yellowgreen) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
