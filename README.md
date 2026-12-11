@@ -1403,6 +1403,10 @@ Systems combining multiple memory representations, stores, modalities, time scal
    Taeyoon Kwon, Dongwook Choi, Hyojun Kim, et al. *ICLR 2026*. [[Paper](https://arxiv.org/abs/2505.16348)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Hybrid-purple) ![](https://img.shields.io/badge/-Composite-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Personalization-green)
 
+1. **Programmatic Multimodal Memory: Learning to Read Long Videos with Code**\
+   Xuanming Shang, Yuhang Han, Yan Shu, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.41408)] [[Code](https://github.com/Shadow-Weave/PMM)]\
+   ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Hybrid-purple) ![](https://img.shields.io/badge/-Composite-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Multimodal-purple)
+
 1. **Mandol: An Agglomerative Agent Memory System for Long-Term Conversations**\
    Yuhan Zhang, Zhiyuan Guo, Ziheng Zeng, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2606.29778)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Hybrid-purple) ![](https://img.shields.io/badge/-Composite-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
