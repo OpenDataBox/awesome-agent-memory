@@ -2555,6 +2555,10 @@ Paper-backed implementations are linked beside their papers above. The following
    Valor Digital. [[Website](https://valorbrain.com.br/?utm_source=opendatabox&utm_medium=diretorio&utm_campaign=autoridade)] [[Docs](https://docs.valorbrain.com.br)] [[GitHub](https://github.com/ValorBrain/valorbrain-cli)] [MIT](https://github.com/ValorBrain/valorbrain-cli/blob/main/LICENSE) (CLI). [[Benchmark](https://github.com/ValorBrain/valorbrain-amb)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Shared_Team_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **cocomem (Local Full-Text Search over Coding-Agent Session History)**\
+   CocoIndex. [[GitHub](https://github.com/cocoindex-io/cocomem)] [[Blog](https://cocoindex.io/blogs/cocomem/)] [Apache-2.0](https://github.com/cocoindex-io/cocomem/blob/main/LICENSE). [[Benchmark](https://github.com/cocoindex-io/cocomem/tree/main/bench/longmemeval)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-Full_Text_Search-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
