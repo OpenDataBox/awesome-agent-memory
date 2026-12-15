@@ -1909,6 +1909,10 @@ Foundational retrieval, reasoning, reflection, and context-management methods co
    Yining Chen, Jihao Zhao, Bo Tang, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2605.09530)]\
    ![](https://img.shields.io/badge/-Security-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Privacy-red)
 
+1. **Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents**\
+   Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2612.07857)] [[Code](https://github.com/yagobski/EvoPrivacy)]\
+   ![](https://img.shields.io/badge/-Security-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Privacy-red)
+
 1. **Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall**\
    Joshua Adler, Guy Zehavi. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2605.04897)]\
    ![](https://img.shields.io/badge/-Analysis-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Retrieval-green)
