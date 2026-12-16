@@ -923,6 +923,10 @@ Memory organized as entities, relations, notes, events, or episodes connected by
    Xingyu Tan, Xiaoyang Wang, Qing Liu, et al. *WWW 2026*. [[Paper](https://arxiv.org/abs/2510.13614)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Graph-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
 
+1. **EvoMemState: Evolving Memory State for Personal Agents**\
+   Zhishang Xiang, Yunbo Tang, Zhongqiao Liu, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.03743)]\
+   ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Graph-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Personalization-green)
+
 1. **DYNA : Dynamic Episodic Memory Networks for Augmenting Large Language Models with Temporal Knowledge Graphs in Continuous Learning**\
    Ali Sarabadani, Mahtab Tajvidiyan. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2606.15778)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Graph-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
