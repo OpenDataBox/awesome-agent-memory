@@ -2567,6 +2567,10 @@ Paper-backed implementations are linked beside their papers above. The following
    CocoIndex. [[GitHub](https://github.com/cocoindex-io/cocomem)] [[Blog](https://cocoindex.io/blogs/cocomem/)] [Apache-2.0](https://github.com/cocoindex-io/cocomem/blob/main/LICENSE). [[Benchmark](https://github.com/cocoindex-io/cocomem/tree/main/bench/longmemeval)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-Full_Text_Search-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **Remembrance (Shared, Reviewed Memory for AI Coding Agents)**\
+   DreamArk. [[Docs](https://remembrance.dev/docs/remembrancer)] [[GitHub](https://github.com/DreamArkInc/remembrance-skills)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
