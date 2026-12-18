@@ -2567,6 +2567,10 @@ Paper-backed implementations are linked beside their papers above. The following
    CocoIndex. [[GitHub](https://github.com/cocoindex-io/cocomem)] [[Blog](https://cocoindex.io/blogs/cocomem/)] [Apache-2.0](https://github.com/cocoindex-io/cocomem/blob/main/LICENSE). [[Benchmark](https://github.com/cocoindex-io/cocomem/tree/main/bench/longmemeval)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-Full_Text_Search-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **Adaptive Agent Memory Research (Placebo-Controlled Experiments on When Past Examples Help LLM Agents)**\
+   krapcys1-maker. [[GitHub](https://github.com/krapcys1-maker/adaptive-agent-memory-research)]\
+   ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Evaluation-purple) ![](https://img.shields.io/badge/-Procedural_Memory-purple) ![](https://img.shields.io/badge/-Open_Data-lightgrey)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
