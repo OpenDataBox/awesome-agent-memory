@@ -2587,6 +2587,10 @@ Paper-backed implementations are linked beside their papers above. The following
    DreamArk. [[Docs](https://remembrance.dev/docs/remembrancer)] [[GitHub](https://github.com/DreamArkInc/remembrance-skills)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **Adaptive Agent Memory Research (Placebo-Controlled Experiments on When Past Examples Help LLM Agents)**\
+   krapcys1-maker. [[GitHub](https://github.com/krapcys1-maker/adaptive-agent-memory-research)]\
+   ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Evaluation-purple) ![](https://img.shields.io/badge/-Procedural_Memory-purple) ![](https://img.shields.io/badge/-Open_Data-lightgrey)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
