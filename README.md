@@ -923,6 +923,10 @@ Memory organized as entities, relations, notes, events, or episodes connected by
    Xingyu Tan, Xiaoyang Wang, Qing Liu, et al. *WWW 2026*. [[Paper](https://arxiv.org/abs/2510.13614)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Graph-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
 
+1. **EvoMemState: Evolving Memory State for Personal Agents**\
+   Zhishang Xiang, Yunbo Tang, Zhongqiao Liu, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.03743)]\
+   ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Graph-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Personalization-green)
+
 1. **DYNA : Dynamic Episodic Memory Networks for Augmenting Large Language Models with Temporal Knowledge Graphs in Continuous Learning**\
    Ali Sarabadani, Mahtab Tajvidiyan. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2606.15778)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Graph-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
@@ -1909,6 +1913,10 @@ Foundational retrieval, reasoning, reflection, and context-management methods co
    Yining Chen, Jihao Zhao, Bo Tang, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2605.09530)]\
    ![](https://img.shields.io/badge/-Security-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Privacy-red)
 
+1. **Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents**\
+   Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2612.07857)] [[Code](https://github.com/yagobski/EvoPrivacy)]\
+   ![](https://img.shields.io/badge/-Security-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Privacy-red)
+
 1. **Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall**\
    Joshua Adler, Guy Zehavi. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2605.04897)]\
    ![](https://img.shields.io/badge/-Analysis-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Retrieval-green)
@@ -2566,6 +2574,14 @@ Paper-backed implementations are linked beside their papers above. The following
 1. **cocomem (Local Full-Text Search over Coding-Agent Session History)**\
    CocoIndex. [[GitHub](https://github.com/cocoindex-io/cocomem)] [[Blog](https://cocoindex.io/blogs/cocomem/)] [Apache-2.0](https://github.com/cocoindex-io/cocomem/blob/main/LICENSE). [[Benchmark](https://github.com/cocoindex-io/cocomem/tree/main/bench/longmemeval)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-Full_Text_Search-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
+1. **ClickHouse Loom (Self-Hosted Memory for Coding Agents, Linked to Code)**\
+   ClickHouse. [[Website](https://loom.clickhouse.com/docs/)] [[GitHub](https://github.com/ClickHouse/loom)] [Apache-2.0](https://github.com/ClickHouse/loom/blob/main/LICENSE). [[Benchmark](https://loom.clickhouse.com/docs/benchmarks/results)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Self_Hosted-purple) ![](https://img.shields.io/badge/-Shared_Team_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-Code_Linked_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
+1. **Fidelis Memory (Local Note Storage and Verbatim Passage Retrieval for Coding Agents)**\
+   Hermes Labs. [[GitHub](https://github.com/hermes-labs-ai/fidelis)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
 1. **Remembrance (Shared, Reviewed Memory for AI Coding Agents)**\
    DreamArk. [[Docs](https://remembrance.dev/docs/remembrancer)] [[GitHub](https://github.com/DreamArkInc/remembrance-skills)]\
