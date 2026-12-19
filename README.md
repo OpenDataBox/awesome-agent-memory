@@ -2575,6 +2575,10 @@ Paper-backed implementations are linked beside their papers above. The following
    ClickHouse. [[Website](https://loom.clickhouse.com/docs/)] [[GitHub](https://github.com/ClickHouse/loom)] [Apache-2.0](https://github.com/ClickHouse/loom/blob/main/LICENSE). [[Benchmark](https://loom.clickhouse.com/docs/benchmarks/results)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Self_Hosted-purple) ![](https://img.shields.io/badge/-Shared_Team_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-Code_Linked_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **Fidelis Memory (Local Note Storage and Verbatim Passage Retrieval for Coding Agents)**\
+   Hermes Labs. [[GitHub](https://github.com/hermes-labs-ai/fidelis)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_First-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
