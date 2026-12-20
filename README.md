@@ -755,6 +755,10 @@ Memory stored in model parameters, learned memory modules, hidden states, attent
    Ali Behrouz, Meisam Razaviyayn, Peilin Zhong, et al. *NeurIPS 2025*. [[Paper](https://arxiv.org/abs/2512.24695)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Internal-orange) ![](https://img.shields.io/badge/-Latent-purple) ![](https://img.shields.io/badge/-Working-purple) ![](https://img.shields.io/badge/-Memory_Management-orange)
 
+1. **ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation**\
+   Pengcheng Huang, Zhenghao Liu, Yukun Yan, et al. *NeurIPS 2025*. [[Paper](https://arxiv.org/abs/2502.15543)] [[Code](https://github.com/OpenBMB/ParamMute)]\
+   ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Internal-orange) ![](https://img.shields.io/badge/-Parameter-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
+
 1. **EpMAN: Episodic Memory AttentioN for Generalizing to Longer Contexts**\
    Subhajit Chaudhury, Payel Das, Sarathkrishna Swaminathan, et al. *ACL 2025*. [[Paper](https://aclanthology.org/2025.acl-long.574/)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Internal-orange) ![](https://img.shields.io/badge/-Latent-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
