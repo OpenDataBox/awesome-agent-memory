@@ -1415,6 +1415,10 @@ Systems combining multiple memory representations, stores, modalities, time scal
    Xuanming Shang, Yuhang Han, Yan Shu, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.41408)] [[Code](https://github.com/Shadow-Weave/PMM)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Hybrid-purple) ![](https://img.shields.io/badge/-Composite-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Multimodal-purple)
 
+1. **Compaction, Decay and Reinforcement in a Two-Tier Conversational Memory: A Paired Evaluation Against Retrieval-Augmented Generation**\
+   Osamudiamen Edogun, Joshua Obigwe, Irfan Mehmood. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.09807)] [[Code](https://github.com/Openloft-Ai/nmafc)]\
+   ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Hybrid-purple) ![](https://img.shields.io/badge/-Composite-purple) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Consolidation-orange)
+
 1. **Mandol: An Agglomerative Agent Memory System for Long-Term Conversations**\
    Yuhan Zhang, Zhiyuan Guo, Ziheng Zeng, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2606.29778)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-Hybrid-purple) ![](https://img.shields.io/badge/-Composite-purple) ![](https://img.shields.io/badge/-Episodic-green) ![](https://img.shields.io/badge/-Memory_Management-orange)
@@ -2594,6 +2598,10 @@ Paper-backed implementations are linked beside their papers above. The following
 1. **Adaptive Agent Memory Research (Placebo-Controlled Experiments on When Past Examples Help LLM Agents)**\
    krapcys1-maker. [[GitHub](https://github.com/krapcys1-maker/adaptive-agent-memory-research)]\
    ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Evaluation-purple) ![](https://img.shields.io/badge/-Procedural_Memory-purple) ![](https://img.shields.io/badge/-Open_Data-lightgrey)
+
+1. **OpenLoft (Conversational Memory with Decay, Reinforcement and Temporal Invalidation)**\
+   OpenLoft. [[Website](https://www.openloft.xyz)] [[Docs](https://www.openloft.xyz/docs)] [[GitHub](https://github.com/Openloft-Ai/nmafc)] [[Paper](https://arxiv.org/abs/2611.09807)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Self_Hosted-purple) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
 [⬆️ top](#table-of-contents)
 
