@@ -97,6 +97,10 @@ Memory represented as a flat sequence, textual summary, note, trajectory, or exp
    Yunzhe Wang, Mesut Erhan Unal, Sheng Zhang, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.10439)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Textual-blue) ![](https://img.shields.io/badge/-Procedural-yellowgreen) ![](https://img.shields.io/badge/-Multi_Agent-purple)
 
+1. **Governed Persistent Memory: Source-Bound State Semantics and Fail-Closed Release for Long-Horizon Agents**\
+   Guodong Xu. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2608.12476)]\
+   ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Textual-blue) ![](https://img.shields.io/badge/-Semantic-green) ![](https://img.shields.io/badge/-Lifecycle-orange)
+
 1. **AutoMem: Automated Learning of Memory as a Cognitive Skill**\
    Shengguang Wu, Hao Zhu, Yuhui Zhang, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2607.01224)]\
    ![](https://img.shields.io/badge/-Method-lightgrey) ![](https://img.shields.io/badge/-External-blue) ![](https://img.shields.io/badge/-Textual-blue) ![](https://img.shields.io/badge/-Procedural-yellowgreen) ![](https://img.shields.io/badge/-Lifecycle-orange)
@@ -2590,6 +2594,10 @@ Paper-backed implementations are linked beside their papers above. The following
 1. **Remembrance (Shared, Reviewed Memory for AI Coding Agents)**\
    DreamArk. [[Docs](https://remembrance.dev/docs/remembrancer)] [[GitHub](https://github.com/DreamArkInc/remembrance-skills)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
+1. **Aethmere Agent Client (Local Project Context for Codex and Claude Code)**\
+   Aethmere. [[Website](https://aethmere.com/en/)] [[GitHub](https://github.com/kzkz137806/aethmere)]\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_Storage-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
 1. **Adaptive Agent Memory Research (Placebo-Controlled Experiments on When Past Examples Help LLM Agents)**\
    krapcys1-maker. [[GitHub](https://github.com/krapcys1-maker/adaptive-agent-memory-research)]\
