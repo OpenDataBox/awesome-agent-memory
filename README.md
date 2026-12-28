@@ -2611,6 +2611,10 @@ Paper-backed implementations are linked beside their papers above. The following
    OpenLoft. [[Website](https://www.openloft.xyz)] [[Docs](https://www.openloft.xyz/docs)] [[GitHub](https://github.com/Openloft-Ai/nmafc)] [[Paper](https://arxiv.org/abs/2611.09807)]\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Self_Hosted-purple) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **QuoteMem (Agent Memory with Source Quotes and Version History)**\
+   QuoteMem. [[Website](https://quotemem.github.io/QuoteMem/)] [[Docs](https://github.com/QuoteMem/QuoteMem/blob/main/docs/agents.md)] [[GitHub](https://github.com/QuoteMem/QuoteMem)] [MIT](https://github.com/QuoteMem/QuoteMem/blob/main/LICENSE).\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Self_Hosted-purple) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
