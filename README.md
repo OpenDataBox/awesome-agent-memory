@@ -2615,6 +2615,10 @@ Paper-backed implementations are linked beside their papers above. The following
    QuoteMem. [[Website](https://quotemem.github.io/QuoteMem/)] [[Docs](https://github.com/QuoteMem/QuoteMem/blob/main/docs/agents.md)] [[GitHub](https://github.com/QuoteMem/QuoteMem)] [MIT](https://github.com/QuoteMem/QuoteMem/blob/main/LICENSE).\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Self_Hosted-purple) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **CogmemAi (Hosted Memory with Rule Checks and Work Review for Coding Agents)**\
+   HiFriendbot. [[Website](https://hifriendbot.com/developer/)] [[Docs](https://hifriendbot.com/developer/quickstart/)] [[GitHub](https://github.com/hifriendbot/cogmemai-mcp)] [MIT](https://github.com/hifriendbot/cogmemai-mcp/blob/main/LICENSE) (client).\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
