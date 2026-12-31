@@ -2619,6 +2619,10 @@ Paper-backed implementations are linked beside their papers above. The following
    HiFriendbot. [[Website](https://hifriendbot.com/developer/)] [[Docs](https://hifriendbot.com/developer/quickstart/)] [[GitHub](https://github.com/hifriendbot/cogmemai-mcp)] [MIT](https://github.com/hifriendbot/cogmemai-mcp/blob/main/LICENSE) (client).\
    ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Hosted_Memory-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
 
+1. **tendmemory (Agent Memory that Rereads Its Sources at Recall)**\
+   Conor Bronsdon. [[Website](https://tendmemory.com)] [[Docs](https://tendmemory.com/docs/INSTALL)] [[GitHub](https://github.com/conorbronsdon/tendmemory)] [Apache-2.0](https://github.com/conorbronsdon/tendmemory/blob/main/LICENSE).\
+   ![](https://img.shields.io/badge/-Product-lightgrey) ![](https://img.shields.io/badge/-Local_Storage-purple) ![](https://img.shields.io/badge/-Coding_Agents-purple) ![](https://img.shields.io/badge/-MCP-yellowgreen)
+
 [⬆️ top](#table-of-contents)
 
 ## Citation
