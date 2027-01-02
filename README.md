@@ -2495,6 +2495,10 @@ Paper-backed implementations are linked beside their papers above. The following
    OpenDataBox. [[GitHub](https://github.com/OpenDataBox/MemoryData)]\
    ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Evaluation_Platform-purple) ![](https://img.shields.io/badge/-Memory_Systems-purple) ![](https://img.shields.io/badge/-Datasets-lightgrey)
 
+1. **Artificial Persona**\
+   Artificial Persona. [[Website](https://artificialpersona.org)] [[GitHub](https://github.com/Artificial-Persona/artificial-persona-local)]\
+   Shared memory, drive files, `AGENTS.md` instructions, `SKILL.md` skills, and isolated MCP connections across AI apps; includes MIT open-source local edition.
+
 1. **Agent Memory Paper List**\
    Shichun-Liu. [[GitHub](https://github.com/Shichun-Liu/Agent-Memory-Paper-List)]\
    ![](https://img.shields.io/badge/-Resource-lightgrey) ![](https://img.shields.io/badge/-Paper_List-lightgrey) ![](https://img.shields.io/badge/-Agent_Memory-purple) ![](https://img.shields.io/badge/-Taxonomy-yellowgreen)
